@@ -68,7 +68,7 @@ jobs:
           fi
           du -sh web-app/dist
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         with:
           path: web-app/dist
