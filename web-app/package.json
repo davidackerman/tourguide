@@ -13,17 +13,17 @@
     "test:smoke": "node tests/workspace_smoke.mjs"
   },
   "dependencies": {
-    "@mlc-ai/web-llm": "^0.2.84",
-    "@types/papaparse": "^5.5.2",
-    "js-yaml": "^5.1.0",
+    "@mlc-ai/web-llm": "^0.2.89",
+    "@types/papaparse": "^5.5.3",
+    "js-yaml": "^5.6.0",
     "neuroglancer": "^2.41.2",
-    "papaparse": "^5.5.4",
-    "sql.js": "^1.14.1",
-    "zarrita": "^0.7.3"
+    "papaparse": "^5.7.1",
+    "sql.js": "^1.17.0",
+    "zarrita": "^0.7.7"
   },
   "devDependencies": {
     "@types/js-yaml": "^4.0.9",
-    "@types/sql.js": "^1.4.11",
+    "@types/sql.js": "^1.16.1",
     "@types/ws": "^8.18.1",
     "playwright": "^1.61.1",
     "typescript": "^7.0.2",
